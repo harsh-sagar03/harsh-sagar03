@@ -5,7 +5,7 @@
 <p align="center">
   <a href="mailto:harshsagar303@gmail.com"><strong>Email</strong></a>
   &nbsp;·&nbsp; <a href="https://linkedin.com/in/harsh-sagar03"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp; <a href="https://unstop.com/u/harshsag28003"><strong>Unstop</strong></a>
+  &nbsp;·&nbsp; <a href="https://www.credly.com/users/harsh-sagar03"><strong>Credly</strong></a>
 </p>
 
 ## Hey, I’m Harsh
