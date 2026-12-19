@@ -41,12 +41,12 @@ I study computer science and engineering. I like getting close to the system, wh
     </tr>
     <tr>
       <td width="28%">
-        <a href="https://github.com/harsh-sagar03/CrediScope"><img src="assets/crediscope.webp" width="100%" alt="View the CrediScope repository"></a>
+        <a href="https://github.com/harsh-sagar03/LANyard"><img src="assets/lanyard.webp" width="100%" alt="View the LANyard repository"></a>
       </td>
       <td>
-        <a href="https://github.com/harsh-sagar03/CrediScope"><strong>CrediScope</strong></a>
-        <br>An education platform built as a three-tier Flask application backed by SQLite.
-        <br><code>Flask</code> <code>SQLite</code>
+        <a href="https://github.com/harsh-sagar03/LANyard"><strong>LANyard</strong></a>
+        <br>Move files between your Mac and a phone or another computer over your local network. Pair through a browser and resume interrupted transfers.
+        <br><code>macOS</code> <code>Python</code> <code>AppKit</code>
       </td>
     </tr>
   </tbody>
