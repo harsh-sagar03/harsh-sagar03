@@ -68,20 +68,19 @@ I study computer science and engineering. I like getting close to the system, wh
 
 ## Hackathons
 
-- **CodeFusion National Innovation Challenge** · Second runner-up
-- **Hack & Break Challenge** · Competed with Team Sentinel Swarm
-- **Innovate 3.0** · Participated as a developer
+**CodeFusion National Innovation Challenge** · Second runner-up\
+Advanced through multiple judging rounds and pitched a technical prototype live.
 
-If you’re building something open source or putting together a hackathon team, [say hi](mailto:harshsagar303@gmail.com).
+**Hack & Break Challenge** · March 2026\
+Designed and pitched a prototype for an AI-driven cybersecurity framework with Team Sentinel Swarm.
+
+**Innovate 3.0 Hackathon** · January 2026\
+Built and demoed an AI-powered browser extension prototype.
 
 ## GitHub activity
 
-[View my contributions on GitHub](https://github.com/harsh-sagar03?tab=overview)
+<a href="https://github.com/harsh-sagar03?tab=overview">
+  <img src="assets/activity.webp" width="100%" alt="GitHub calendar showing 170 contributions from December 20, 2025 to December 19, 2026">
+</a>
 
-<details>
-  <summary><strong>Activity graph, stats, and streak</strong></summary>
-  <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh-sagar03&amp;bg_color=0b1821&amp;color=c6e2de&amp;line=67d5be&amp;point=def5ef&amp;area=true&amp;hide_border=true" width="100%" alt="Harsh Sagar’s GitHub contribution activity">
-  <img src="https://github-readme-stats.vercel.app/api?username=harsh-sagar03&amp;bg_color=0b1821&amp;title_color=67d5be&amp;text_color=c6e2de&amp;icon_color=67d5be&amp;show_icons=true&amp;hide_border=true" width="48%" alt="Harsh Sagar’s GitHub stats">
-  <img src="https://streak-stats.demolab.com?user=harsh-sagar03&amp;background=0b1821&amp;ring=67d5be&amp;fire=67d5be&amp;currStreakLabel=67d5be&amp;currStreakNum=c6e2de&amp;sideNums=c6e2de&amp;sideLabels=c6e2de&amp;dates=a8c2c0&amp;hide_border=true" width="48%" alt="Harsh Sagar’s GitHub contribution streak">
-</details>
+Snapshot from December 19, 2026 · [Live contribution history](https://github.com/harsh-sagar03?tab=overview)
