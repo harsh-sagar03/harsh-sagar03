@@ -60,14 +60,8 @@ Collaborating with core maintainers to modernize the z/OS mainframe ecosystem by
 * **[BitScope](https://github.com/Yash6163/BitScope)** · `Python` `XGBoost` `Data Scraping`
   > Cryptocurrency tracking and analysis tool built with custom scrapers to continuously collect financial news and Bitcoin pricing metrics, paired with an XGBoost model for data-driven predictive analysis.
 
-* **[CrediScope](https://github.com/harsh-sagar03/CrediScope)** · `Flask` `SQLite`
-  > EdTech platform built on a three-tier monolithic architecture using Flask and SQLite.
-
-* **CogniShift** · *Innovate 3.0 Prototype · Jan 2026*
-  > AI-powered browser extension prototype engineered to optimize and automate online workflows.
-
-* **Sentinel-JIT** · *Hack & Break Prototype · Mar 2026*
-  > AI-driven cybersecurity deception prototype focused on proactive threat modeling, built with Team Sentinel Swarm.
+* **[LANyard](https://github.com/harsh-sagar03/LANyard)** · `macOS` `Python` `AppKit`
+  > Local-network file transfer utility for moving files between a Mac and a phone or another computer, with browser-based pairing and support for resuming interrupted transfers.
 
 ---
 
@@ -97,7 +91,7 @@ B.Tech in Computer Science and Engineering · *Expected July 2028*
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh-sagar03&bg_color=07141c&color=dfd8c7&line=66c0aa&point=dfd8c7&area=true&area_color=66c0aa&hide_border=true&height=300" alt="Harsh Sagar's Contribution Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=harsh-sagar03&bg_color=07141c&color=dfd8c7&line=66c0aa&point=dfd8c7&area=true&area_color=66c0aa&hide_border=true&height=300" alt="Harsh Sagar's Contribution Graph" width="100%" />
 </p>
 
 ---
