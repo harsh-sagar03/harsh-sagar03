@@ -1,5 +1,9 @@
 <img src="./assets/header.jpg" alt="Harsh Sagar — Systems · Open Source" width="100%" />
 
+<p align="center">
+  <a href="https://www.credly.com/users/harsh-sagar03"><img src="https://img.shields.io/badge/Credly-0d1f26?style=for-the-badge&logo=credly&logoColor=66c0aa" alt="Credly" /></a>
+</p>
+
 ### Professional Summary
 Computer Science & Engineering student specializing in core software development, systems optimization, and intelligent data systems. Currently working as an LFX Mentee at The Linux Foundation (zopen community), modernizing the z/OS mainframe ecosystem. I combine algorithmic problem-solving with software engineering to deliver production-quality systems.
 
