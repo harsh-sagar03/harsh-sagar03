@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.webp" width="100%" alt="Harsh Sagar. Systems, open source, and applied machine learning.">
+  <img src="assets/header.webp" width="100%" alt="Harsh Sagar. Systems · Open Source.">
 </p>
 
 <p align="center">
