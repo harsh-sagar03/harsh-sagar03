@@ -1,90 +1,87 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Harsh%20Sagar&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%"/>
+<p align="center">
+  <img src="assets/header.webp" width="100%" alt="Harsh Sagar. Systems, open source, and applied machine learning.">
+</p>
 
-### Professional Summary
-Computer Science & Engineering student specializing in core software development, systems optimization, and intelligent data systems. Currently working as an LFX Mentee at The Linux Foundation (zopen community), modernizing the z/OS mainframe ecosystem. I combine algorithmic problem-solving with software engineering to deliver production-quality systems.
+<p align="center">
+  <a href="mailto:harshsagar303@gmail.com"><strong>Email</strong></a>
+  &nbsp;·&nbsp; <a href="https://linkedin.com/in/harsh-sagar03"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp; <a href="https://unstop.com/u/harshsag28003"><strong>Unstop</strong></a>
+</p>
 
----
+## Hey, I’m Harsh
 
-### Experience
+I study computer science and engineering. I like getting close to the system, whether that’s porting a developer tool to a mainframe or building a model to make sense of messy data.
 
-**LFX Mentee** | *The Linux Foundation (Open Mainframe Project)*
-Collaborating with core maintainers to port modern open-source developer tooling to the z/OS mainframe ecosystem, writing and testing system-level software across C/C++, Java, and Go.
+> **On the mainframe**\
+> I’m an **LFX mentee with The Linux Foundation’s Open Mainframe Project**. I work with the [zopen community](https://github.com/ZOSOpenTools) to port and test open-source developer tools on z/OS using C/C++, Java, and Go.
 
----
+## Selected projects
 
-### Current Focus & Collaboration
-
-*   **Learning:** Diving deeper into advanced machine learning architectures, LLM integrations, and systems optimization.
-*   **Collaborating:** Always open to teaming up for hackathons and open-source engineering projects.
-*   **Ask Me About:** Idk man, just dm me or somethin.
-
----
-
-### Technical Arsenal
-
-**Languages & Core Tech**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-**AI, ML & Tools**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge&logo=mathworks&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### Featured Projects
-
-*   **[EnigmaShare](https://github.com/harsh-sagar03/enigmashare)**
-    > A zero-knowledge, end-to-end encrypted file sharing platform where client-side decryption keys never reach the backend. Built with React, TypeScript, Supabase, and PostgreSQL.
-
-*   **[BitScope](https://github.com/Yash6163/BitScope)**
-    > A Bitcoin tracking application utilizing custom data scrapers and an XGBoost machine learning model for predictive analysis.
-
-*   **[CrediScope](https://github.com/harsh-sagar03/CrediScope)**
-    > A highly scalable EdTech platform built on a robust three-tier monolithic architecture using Flask and SQLite.
-
-*   **[CogniShift](#)**
-    > An AI-powered browser extension engineered to optimize and automate online workflows.
-
-*   **[Sentinel-JIT](#)**
-    > A prototype for an autonomous cybersecurity deception system focusing on proactive threat modeling.
-
----
-
-### Achievements
-*   **CodeFusion National Innovation Challenge:** Second Runner-up
-*   **Hack & Break Challenge:** Competitor with Team Sentinel Swarm.
-*   **Innovate 3.0 Hackathon:** Competitor and Developer.
-
----
-
-### GitHub Analytics
-
-<table align="center" style="border: none;">
-  <tr>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=harsh-sagar03&theme=dracula&show_icons=true&hide_border=true" width="100%" />
-    </td>
-    <td width="50%">
-      <img src="https://streak-stats.demolab.com?user=harsh-sagar03&theme=pride&hide_border=true" width="100%" />
-    </td>
-  </tr>
+<table>
+  <tbody>
+    <tr>
+      <td width="28%">
+        <a href="https://github.com/harsh-sagar03/enigmashare"><img src="assets/enigmashare.webp" width="100%" alt="View the EnigmaShare repository"></a>
+      </td>
+      <td>
+        <a href="https://github.com/harsh-sagar03/enigmashare"><strong>EnigmaShare</strong></a>
+        <br>End-to-end encrypted file sharing. Decryption keys stay on the client.
+        <br><code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code>
+      </td>
+    </tr>
+    <tr>
+      <td width="28%">
+        <a href="https://github.com/Yash6163/BitScope"><img src="assets/bitscope.webp" width="100%" alt="View the BitScope repository"></a>
+      </td>
+      <td>
+        <a href="https://github.com/Yash6163/BitScope"><strong>BitScope</strong></a>
+        <br>Pairs news and social sentiment with Bitcoin price data to study how the market moves.
+        <br><code>Python</code> <code>FinBERT</code> <code>XGBoost</code> <code>Streamlit</code>
+      </td>
+    </tr>
+    <tr>
+      <td width="28%">
+        <a href="https://github.com/harsh-sagar03/CrediScope"><img src="assets/crediscope.webp" width="100%" alt="View the CrediScope repository"></a>
+      </td>
+      <td>
+        <a href="https://github.com/harsh-sagar03/CrediScope"><strong>CrediScope</strong></a>
+        <br>An education platform built as a three-tier Flask application backed by SQLite.
+        <br><code>Flask</code> <code>SQLite</code>
+      </td>
+    </tr>
+  </tbody>
 </table>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh-sagar03&theme=pride&hide_border=true&height=300" width="100%"/>
-</div>
+<details>
+  <summary><strong>Other experiments</strong></summary>
 
----
+- **CogniShift** — a browser extension for automating routine tasks with AI.
+- **Sentinel-JIT** — a prototype exploring cyber deception for threat modeling.
 
-### Let's Connect
-<p align="left">
-  <a href="mailto:harshsagar303@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/harsh-sagar03"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://unstop.com/u/harshsag28003"><img src="https://img.shields.io/badge/Unstop-000000?style=for-the-badge&logoColor=white" /></a>
-</p>
+</details>
+
+## Tools & interests
+
+- **Systems and developer tooling** · C/C++, Java, Go, Docker, Git
+- **Data and machine learning** · Python, SQL, TensorFlow, MATLAB
+- **Exploring** · Systems performance and how language models fit into everyday tools
+
+## Hackathons
+
+- **CodeFusion National Innovation Challenge** · Second runner-up
+- **Hack & Break Challenge** · Competed with Team Sentinel Swarm
+- **Innovate 3.0** · Participated as a developer
+
+If you’re building something open source or putting together a hackathon team, [say hi](mailto:harshsagar303@gmail.com).
+
+## GitHub activity
+
+[View my contributions on GitHub](https://github.com/harsh-sagar03?tab=overview)
+
+<details>
+  <summary><strong>Activity graph, stats, and streak</strong></summary>
+  <br>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh-sagar03&amp;bg_color=0b1821&amp;color=c6e2de&amp;line=67d5be&amp;point=def5ef&amp;area=true&amp;hide_border=true" width="100%" alt="Harsh Sagar’s GitHub contribution activity">
+  <img src="https://github-readme-stats.vercel.app/api?username=harsh-sagar03&amp;bg_color=0b1821&amp;title_color=67d5be&amp;text_color=c6e2de&amp;icon_color=67d5be&amp;show_icons=true&amp;hide_border=true" width="48%" alt="Harsh Sagar’s GitHub stats">
+  <img src="https://streak-stats.demolab.com?user=harsh-sagar03&amp;background=0b1821&amp;ring=67d5be&amp;fire=67d5be&amp;currStreakLabel=67d5be&amp;currStreakNum=c6e2de&amp;sideNums=c6e2de&amp;sideLabels=c6e2de&amp;dates=a8c2c0&amp;hide_border=true" width="48%" alt="Harsh Sagar’s GitHub contribution streak">
+</details>
